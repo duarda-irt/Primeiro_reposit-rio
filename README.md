@@ -1,7 +1,7 @@
 
  Estudante  aprendendo programação 
  
- Explorando Python, desenvolvimento web e
+ Explorando o Python, desenvolvimento web e
 Compartilhando meus primeiros projetos🫦
 
 
